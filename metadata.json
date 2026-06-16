@@ -1,0 +1,8 @@
+{
+  "name": "Prospectaê",
+  "description": "Plataforma de prospecção B2B automatizada que extrai leads do Google Maps e entrega listas prontas para abordagem comercial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-primary: #3b82f6;
+  --color-background: #0D0D0D;
+  --color-card: #1A1A1A;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-text-muted: #8E9299;
+  --color-text-main: #FFFFFF;
+  --color-sidebar: #050505;
+  --color-border-input: rgba(255, 255, 255, 0.08);
+  --color-scroll-thumb: rgba(255, 255, 255, 0.05);
+  --color-bg-inner: #111111;
+}
+
+.light {
+  --color-background: #F1F3F6;
+  --color-card: #FFFFFF;
+  --color-line: rgba(0, 0, 0, 0.08);
+  --color-text-muted: #626C7A;
+  --color-text-main: #131A26;
+  --color-sidebar: #FFFFFF;
+  --color-border-input: #E2E8F0;
+  --color-scroll-thumb: rgba(0, 0, 0, 0.08);
+  --color-bg-inner: #F8FAFC;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: var(--color-primary);
+  --color-background: var(--color-background);
+  --color-card: var(--color-card);
+  --color-line: var(--color-line);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-main: var(--color-text-main);
+  --color-sidebar: var(--color-sidebar);
+  --color-border-input: var(--color-border-input);
+  --color-bg-inner: var(--color-bg-inner);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  @apply font-sans antialiased selection:bg-primary/30;
+}
+
+.glass-card {
+  @apply bg-card border border-line backdrop-blur-sm rounded-2xl transition-all duration-200;
+}
+
+.nav-item-active {
+  @apply bg-card text-primary;
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400 font-extrabold tracking-tight;
+  }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/5 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-white/10;
+}
